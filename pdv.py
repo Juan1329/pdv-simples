@@ -466,8 +466,8 @@ class PDVApp:
         tk.Button(frame_botoes_rel, text="VOLTAR", font=("Arial", 14), bg=COR_CINZA, fg=COR_BRANCA, command=self.voltar_para_principal).pack(side="left", padx=10)
         
         # ADICIONE AQUI O NOVO BOTÃO PARA ZERAR VENDAS
-        #btn_zerar_vendas = tk.Button(frame_botoes_rel, text="Zerar Vendas (ADMIN)", font=("Arial", 14, "bold"), bg="#dc3545", fg=COR_BRANCA, command=self.zerar_historico_vendas)
-        #btn_zerar_vendas.pack(side="left", padx=10)
+        btn_zerar_vendas = tk.Button(frame_botoes_rel, text="Zerar Vendas (ADMIN)", font=("Arial", 14, "bold"), bg="#dc3545", fg=COR_BRANCA, command=self.zerar_historico_vendas)
+        btn_zerar_vendas.pack(side="left", padx=10)
         
     def exibir_detalhes_venda(self, event):
         """Exibe os detalhes de uma venda selecionada na tabela."""
