@@ -1,0 +1,10 @@
+{
+    "admin": {
+        "senha": "123",
+        "permissao": "admin"
+    },
+    "juan": {
+        "senha": "123",
+        "permissao": "usuario"
+    }
+}
